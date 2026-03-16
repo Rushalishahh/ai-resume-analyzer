@@ -1,0 +1,15 @@
+We are seeking a talented Machine Learning Engineer to join our fast-paced startup.
+
+Responsibilities:
+- Build and maintain highly scalable backend services using Python and FastAPI.
+- Develop, train, and deploy Machine Learning and NLP models.
+- Work closely with data science teams to implement Deep Learning solutions.
+
+Requirements:
+- 3+ years of experience with Python, React, and SQL.
+- Proficiency with Machine Learning libraries (Scikit-learn, TensorFlow, or PyTorch).
+- Experience with cloud infrastructure, primarily AWS or GCP.
+- Familiarity with Docker, Kubernetes, and CI/CD pipelines.
+
+Bonus: 
+Knowledge of Java or C++ is a plus.

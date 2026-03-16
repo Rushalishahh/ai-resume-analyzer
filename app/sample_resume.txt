@@ -1,0 +1,13 @@
+John Doe
+Senior Software Engineer
+Email: john.doe@example.com | Phone: 555-0100
+
+Experience:
+Backend Developer at AI Solutions (2021-Present)
+- Designed and built scalable RESTful APIs using Python, FastAPI, and Docker.
+- Implemented Natural Language Processing (NLP) models utilizing spaCy.
+- Analyzed large datasets using Pandas, Scikit-learn, and SQL.
+- Deployed microservices on AWS and managed databases including PostgreSQL and SQLite.
+
+Skills:
+Python, FastAPI, Machine Learning, NLP, Git, Docker, SQL, Kubernetes, Data Science
